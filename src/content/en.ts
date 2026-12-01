@@ -345,5 +345,5 @@ export const en: Dictionary = {
       next: { label: "Next project", name: "Stajnia Lauden", slug: "stajnia" },
     },
   },
-  easterEgg: { toast: "Power level: over 9000!" },
+  easterEgg: { toast: "Power level: over 8000!" },
 };

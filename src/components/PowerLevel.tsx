@@ -8,7 +8,7 @@ const DURATION_MS = 4500;
 
 /**
  * Easter egg: the Konami code (or 7 quick clicks on the logo) powers up the
- * portrait with an aura and shows "Power level: over 9000!".
+ * portrait with an aura and shows "Power level: over 8000!".
  */
 export function PowerLevel({ message }: { message: string }) {
   const [active, setActive] = useState(false);

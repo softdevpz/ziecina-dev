@@ -258,7 +258,7 @@
     transition: box-shadow 0.4s;
   }
 
-  /* Easter egg: power level over 9000. */
+  /* Easter egg: power level over 8000. */
   :root[data-power="on"] .portrait::before {
     animation: aura 0.9s ease-in-out infinite alternate;
   }
