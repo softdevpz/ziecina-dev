@@ -51,8 +51,8 @@ export const en: Dictionary = {
         "The stable used to coordinate services, feeding and turnout over social media messengers. I replaced that with one web app used every day by the owners (admins), staff, trainers, horse owners and lessees on phones, tablets and wall-mounted screens.",
       facts: [
         { value: "5", label: "user roles" },
-        { value: "130+", label: "unit tests" },
-        { value: "100+", label: "e2e tests" },
+        { value: "140+", label: "unit tests" },
+        { value: "130+", label: "e2e tests" },
         { value: "PWA", label: "+ Web Push" },
       ],
       stack:
@@ -261,8 +261,8 @@ export const en: Dictionary = {
       heading: "Engineering",
       items: [
         "REST API in NestJS + Prisma/PostgreSQL with email verification, password reset and secure photo uploads.",
-        "**130+ unit and 100+ end-to-end tests** (Jest, Supertest), covering access rules (“a lessee can't see another lessee's fees”).",
-        "CI/CD with GitHub Actions → Docker Compose on a VPS, with Caddy for automatic HTTPS, a database backup before every deploy and data-safe migrations.",
+        "**140+ unit and 130+ end-to-end tests** (Jest, Supertest), covering access rules (“a lessee can't see another lessee's fees”).",
+        "Automatic deployment with GitHub Actions → Docker Compose on a VPS, with Caddy for automatic HTTPS, daily database and photo backups, and data-safe migrations.",
         "A decision log: every significant change is written down with the reason behind it and the options that were rejected.",
       ],
     },

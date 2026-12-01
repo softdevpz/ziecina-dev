@@ -180,7 +180,7 @@ export const forBusiness: ForBusiness = {
       caseStudy: "Przeczytaj pełne case study",
       tech: {
         label: "Technicznie",
-        body: "Aplikacja webowa PWA (Next.js, NestJS, PostgreSQL), pięć ról z uprawnieniami pilnowanymi po stronie serwera, ponad 230 testów automatycznych, automatyczna kopia bazy przed każdą aktualizacją, szyfrowane połączenie HTTPS.",
+        body: "Aplikacja webowa PWA (Next.js, NestJS, PostgreSQL), pięć ról z uprawnieniami pilnowanymi po stronie serwera, ponad 280 testów automatycznych, codzienna kopia zapasowa bazy i zdjęć, szyfrowane połączenie HTTPS.",
       },
     },
   },
@@ -252,7 +252,7 @@ export const forBusiness: ForBusiness = {
       },
       {
         title: "Jakość",
-        body: "Testy automatyczne przed każdą aktualizacją i kopia bazy przed wdrożeniem zmian.",
+        body: "Testy automatyczne sprawdzają najważniejsze funkcje i uprawnienia, a aktualizacje bazy nie naruszają zapisanych danych.",
       },
       {
         title: "Ciągłość",

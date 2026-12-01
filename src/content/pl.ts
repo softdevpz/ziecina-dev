@@ -51,8 +51,8 @@ export const pl: Dictionary = {
         "Stajnia koordynowała usługi, karmienie i wyprowadzanie koni przez komunikatory w mediach społecznościowych. Zastąpiłem to jedną aplikacją webową. Codziennie korzystają z niej właściciele (administratorzy), personel, trenerzy, właściciele koni i dzierżawcy, na telefonach, tabletach i ekranach na ścianach.",
       facts: [
         { value: "5", label: "ról użytkowników" },
-        { value: "130+", label: "testów jednostkowych" },
-        { value: "100+", label: "testów e2e" },
+        { value: "140+", label: "testów jednostkowych" },
+        { value: "130+", label: "testów e2e" },
         { value: "PWA", label: "+ Web Push" },
       ],
       stack:
@@ -261,8 +261,8 @@ export const pl: Dictionary = {
       heading: "Inżynieria",
       items: [
         "REST API w NestJS + Prisma/PostgreSQL z weryfikacją e-mail, resetem hasła i bezpiecznym przesyłaniem zdjęć.",
-        "**Ponad 130 testów jednostkowych i ponad 100 testów end-to-end** (Jest, Supertest), które sprawdzają też uprawnienia („dzierżawca nie zobaczy cudzych opłat”).",
-        "CI/CD w GitHub Actions → Docker Compose na VPS. Caddy daje automatyczny HTTPS, przed każdym wdrożeniem robi się kopia bazy, a migracje nie niszczą danych.",
+        "**Ponad 140 testów jednostkowych i ponad 130 testów end-to-end** (Jest, Supertest), które sprawdzają też uprawnienia („dzierżawca nie zobaczy cudzych opłat”).",
+        "Automatyczne wdrożenie z GitHub Actions → Docker Compose na VPS. Caddy daje automatyczny HTTPS, codziennie robi się kopia bazy i zdjęć, a migracje nie niszczą danych.",
         "Dziennik decyzji: każda istotna zmiana jest zapisana razem z powodem i odrzuconymi opcjami.",
       ],
     },
